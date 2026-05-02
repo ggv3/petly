@@ -12,10 +12,10 @@
   "dependencies": {
     "@petly/database-schema": "*",
     "@fastify/rate-limit": "^10.3.0",
-    "drizzle-orm": "^0.45.1",
-    "fastify": "^5.7.4",
-    "postgres": "^3.4.8",
-    "zod": "^4.3.6"
+    "drizzle-orm": "^0.45.2",
+    "fastify": "^5.8.5",
+    "postgres": "^3.4.9",
+    "zod": "^4.4.2"
   },
   "devDependencies": {
     "tsx": "^4.21.0",
